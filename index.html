@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smog Alert - Lahore</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+    <div class="max-w-6xl mx-auto py-12 px-6">
+
+        <!-- Top Status Bar -->
+        <header class="mb-8">
+            <!-- Change bg-red-600 to bg-green-600 if AQI below 100 -->
+            <aside class="bg-red-600 text-white text-center text-4xl font-bold py-6 rounded-2xl shadow-lg">
+                AQI: 420 - Hazardous (Danger)
+            </aside>
+        </header>
+
+        <!-- Middle Cards Section -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+
+            <article class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+                <h5 class="text-lg font-semibold mb-3">Mask Required?</h5>
+                <p class="text-red-600 font-bold text-xl">Yes 😷</p>
+            </article>
+
+            <article class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+                <h5 class="text-lg font-semibold mb-3">School Open?</h5>
+                <p class="text-red-600 font-bold text-xl">Closed</p>
+            </article>
+
+            <article class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+                <h5 class="text-lg font-semibold mb-3">Visibility Level</h5>
+                <p class="text-yellow-500 font-bold text-xl">Very Low</p>
+            </article>
+
+        </section>
+
+        <!-- Health Advice Section -->
+        <section class="mt-10">
+            <article class="bg-yellow-100 border-l-4 border-yellow-500 p-6 rounded-2xl shadow-lg">
+                <h4 class="text-xl font-bold mb-3">Health Advice</h4>
+                <p class="mb-3">
+                    Avoid outdoor activities. Wear an N95 mask if going outside.
+                    Keep windows closed. Use air purifiers if available.
+                </p>
+                <hr class="my-4 border-gray-300">
+                <p class="font-medium">
+                    Children, elderly, and asthma patients should stay indoors.
+                </p>
+            </article>
+        </section>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smog Detection</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <span class="text-2xl font-bold text-gray-800">Smog Dashboard</span>
+        </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto px-6 py-10">
+
+        <!-- Status Section -->
+        <div class="text-center mb-10">
+            <h1 class="text-4xl font-bold mb-4">
+                AQI <span class="text-gray-500 text-2xl">(Air Quality Index)</span>
+            </h1>
+            <p class="text-lg">
+                If AQI is <span class="text-red-600 font-bold">400+</span> → It's Danger 🚨
+            </p>
+            <p class="text-lg">
+                If AQI is <span class="text-green-600 font-bold">100</span> → It's Good ✅
+            </p>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+
+            <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300 text-center">
+                <h5 class="text-xl font-semibold mb-3">Mask Required</h5>
+                <p class="text-gray-600">For better helping.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300 text-center">
+                <h5 class="text-xl font-semibold mb-3">School Open</h5>
+                <p class="text-gray-600">Not.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300 text-center">
+                <h5 class="text-xl font-semibold mb-3">Visibility Level</h5>
+                <p class="text-gray-600">Not Mentioned.</p>
+            </div>
+
+        </div>
+
+        <!-- Health Advice -->
+        <div class="bg-yellow-100 border-l-4 border-yellow-500 p-6 rounded-2xl shadow-lg">
+            <h2 class="text-2xl font-bold mb-4">Health Advice</h2>
+            <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                <li>Wear a mask when AQI is high.</li>
+                <li>Avoid outdoor exercise on bad air days.</li>
+                <li>Keep windows closed to prevent smog indoors.</li>
+                <li>Drink plenty of water to stay hydrated.</li>
+                <li>Use air purifiers if available.</li>
+            </ol>
+        </div>
+
+    </div>
+
+</body>
+</html>
